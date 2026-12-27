@@ -7,6 +7,11 @@ with sync_playwright() as pw:
     p.on('pageerror',lambda err: print(err))
     p.goto('http://127.0.0.1:8765/dist/RigLab.html')
     p.screenshot(path='/tmp/s.png',full_page=True)
+    p.click('#theme')
+    p.reload()
+    assert p.locator('html.blue').count()==1
+    p.click('#theme')
+    assert p.locator('html.blue').count()==0
     cards=p.locator('#parts button')
     print(p.evaluate('catalog.map(c=>c.length)'))
     for i in range(8):

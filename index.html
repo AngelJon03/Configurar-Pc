@@ -1,28 +1,40 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RigLab · Configurador de PC</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#f6f5ff;background:radial-gradient(ellipse at 30% 0,#201937,transparent 55%),#0c0d13;font:15px 'Segoe UI',Arial,sans-serif;min-height:100vh;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;color:#f5f5f5;background:radial-gradient(ellipse at 30% 0,#191919,transparent 55%),#0d0d0d;font:15px 'Segoe UI',Arial,sans-serif;min-height:100vh;color-scheme:dark}
 main,header{width:min(1280px,94%);margin:auto}header,.row,button{display:flex;align-items:center;justify-content:space-between;gap:10px}
-header{height:78px;border-bottom:1px solid #ffffff18}strong{font-size:24px;letter-spacing:-1px}em{font-style:normal;color:#ac8aff}svg{vertical-align:middle;margin-right:9px}
-button,input,select{font:inherit;color:inherit;border:1px solid #393747;background:#1b1b28;border-radius:10px;padding:11px 15px}button,select{cursor:pointer}button:hover,button:focus-visible{border-color:#a480ff;background:#29233e}button{font-weight:600;font-size:14px}
-.primary,.active{background:#784ae8;border-color:#936aff}.title{margin:32px 0 24px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.4px}p{color:#aaa9be;margin-top:7px;line-height:1.5}h2{font-size:20px;letter-spacing:-.5px}
+header{height:78px;border-bottom:1px solid #ffffff18}strong{font-size:24px;letter-spacing:-1px}em{font-style:normal;color:#8a8a8a}svg{vertical-align:middle;margin-right:9px}
+button,input,select{font:inherit;color:inherit;border:1px solid #373737;background:#1b1b1b;border-radius:10px;padding:11px 15px}button,select{cursor:pointer}button:hover,button:focus-visible{border-color:#808080;background:#232323}button{font-weight:600;font-size:14px}
+.primary,.active{background:#4a4a4a;border-color:#6a6a6a}.title{margin:32px 0 24px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.4px}p{color:#a9a9a9;margin-top:7px;line-height:1.5}h2{font-size:20px;letter-spacing:-.5px}
 .layout{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
-.card{background:linear-gradient(115deg,#232334,#161620);border:1px solid #323142;padding:12px 14px 12px 7px;min-height:132px;border-radius:16px;text-align:left;transition:.18s}
+.card{background:linear-gradient(115deg,#232323,#161616);border:1px solid #313131;padding:12px 14px 12px 7px;min-height:132px;border-radius:16px;text-align:left;transition:.18s}
 .card:hover{transform:translateY(-2px)}.pic{width:32%;aspect-ratio:1;background:url(hardware.webp);background-size:300%;mix-blend-mode:screen;flex:none}
-.card span{flex:1}small{font-size:12px;color:#aaa9be;font-weight:400;line-height:1.5}label{display:block;color:#bb9eff;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;pointer-events:none}
-b{display:block;font-size:16px;margin:6px 0 4px;letter-spacing:-.3px}i{font:22px Arial;color:#928fa8}
-aside,dialog{background:#171722;border:1px solid #333246;border-radius:19px;padding:24px;color:inherit}
-.tabs{display:flex;padding:4px;background:#0d0d15;border-radius:12px;margin:20px 0 12px}.tabs button{flex:1;justify-content:center;padding:9px;border:0}.tabs button:not(.active){background:transparent;color:#aeabc0}
-select{width:100%;font-size:14px}article{margin:21px 0;font-weight:600;font-size:14px}article span,.ok{color:#62e5c0}progress{appearance:none;width:100%;height:7px;display:block;margin-top:9px}progress::-webkit-progress-bar{background:#303042;border-radius:8px}progress::-webkit-progress-value{border-radius:8px;background:linear-gradient(90deg,#8154f8,#b998ff)}
-.power{padding:16px 20px;border:1px solid #353345;border-radius:14px;background:#171721;margin-top:14px}.warn{color:#ffb567}dialog{width:min(800px,95%);max-height:85vh}dialog::backdrop{background:#05050bcc;backdrop-filter:blur(6px)}input{width:100%;margin:16px 0}.selected{border-color:#af8aff}footer{margin:18px 0 32px}
+.card span{flex:1}small{font-size:12px;color:#a9a9a9;font-weight:400;line-height:1.5}label{display:block;color:#9e9e9e;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;pointer-events:none}
+b{display:block;font-size:16px;margin:6px 0 4px;letter-spacing:-.3px}i{font:22px Arial;color:#8f8f8f}
+aside,dialog{background:#171717;border:1px solid #323232;border-radius:19px;padding:24px;color:inherit}
+.tabs{display:flex;padding:4px;background:#0d0d0d;border-radius:12px;margin:20px 0 12px}.tabs button{flex:1;justify-content:center;padding:9px;border:0}.tabs button:not(.active){background:transparent;color:#ababab}
+select{width:100%;font-size:14px}article{margin:21px 0;font-weight:600;font-size:14px}article span,.ok{color:#62e5c0}progress{appearance:none;width:100%;height:7px;display:block;margin-top:9px}progress::-webkit-progress-bar{background:#303030;border-radius:8px}progress::-webkit-progress-value{border-radius:8px;background:linear-gradient(90deg,#545454,#989898)}
+.power{padding:16px 20px;border:1px solid #333333;border-radius:14px;background:#171717;margin-top:14px}.warn{color:#ffb567}dialog{width:min(800px,95%);max-height:85vh}dialog::backdrop{background:#050505cc;backdrop-filter:blur(6px)}input{width:100%;margin:16px 0}.selected{border-color:#8a8a8a}footer{margin:18px 0 32px}
 @media(max-width:1080px){.layout{grid-template-columns:1fr}.card{min-height:110px}.pic{max-width:125px}}
 @media(max-width:680px){.grid{grid-template-columns:1fr}.title{display:block}.title button{margin-top:14px}aside,dialog{padding:15px}header button{font-size:12px;padding:10px}.pic{width:28%}.card{padding:6px 13px}article{font-size:13px}}
+
+:root{--tone:#ff873d;--solid:#ba4700;--glow:#351d11;--filter:grayscale(1) sepia(.6) saturate(2)}
+:root.blue{--tone:#54bdff;--solid:#0067b7;--glow:#0b263e;--filter:grayscale(1) sepia(.5) saturate(2) hue-rotate(165deg)}
+body{background:radial-gradient(ellipse at 25% 0,var(--glow),transparent 55%),#0d1014}
+em,label,i,summary{color:var(--tone)}
+header svg{stroke:var(--tone)}
+.card{background:linear-gradient(120deg,#212529,#15181c)}
+.card:hover,button:hover,.selected{border-color:var(--tone);background:var(--glow)}
+.primary,.active{background:var(--solid);border-color:var(--tone)}
+progress::-webkit-progress-value{background:var(--tone)}
+.pic{filter:var(--filter)}
+@media(max-width:490px){header{height:auto;flex-wrap:wrap;padding:14px 0}.row{gap:6px}header button{padding:8px}}
 </style>
-<header><strong><svg width="32" height="36" viewBox="0 0 32 36" fill="none" stroke="#a57aff" stroke-width="3"><path d="M16 2 30 10V26L16 34 2 26V10Z M2 10 16 18 30 10 M16 18V34 M9 6 23 14V22"/></svg>Rig<em>Lab</em></strong><div class="row"><button id="reset">Reiniciar</button><button class="primary" id="save">↓ Guardar lista</button></div></header>
+<header><strong><svg width="32" height="36" viewBox="0 0 32 36" fill="none" stroke="#7a7a7a" stroke-width="3"><path d="M16 2 30 10V26L16 34 2 26V10Z M2 10 16 18 30 10 M16 18V34 M9 6 23 14V22"/></svg>Rig<em>Lab</em></strong><div class="row"><button id="theme">Azul</button><button id="reset">Reiniciar</button><button class="primary" id="save">↓ Guardar lista</button></div></header>
 <main><div class="title"><h1>Arma tu PC<em>.</em></h1><p>Elige cada componente y descubre cómo rendiría tu equipo.</p></div>
 <div class="layout"><section><div class="grid" id="parts"></div><div class="power" id="power"></div><p><small>Imágenes ilustrativas por familia. Antes de comprar, verifica placa base, socket, memoria, dimensiones y conectores.</small></p></section>
 <aside><div class="row"><h2>Rendimiento</h2><label>FPS estimados</label></div><div class="tabs" id="tabs"></div><select id="quality" aria-label="Calidad gráfica"><option value="1">Calidad alta</option><option value="1.32">Calidad media</option><option value=".77">Calidad ultra</option></select><div id="games"></div>
 <small>Rangos orientativos calculados a resolución nativa de renderizado, sin ray tracing, reescalado ni generación de cuadros. No son pruebas reales.</small><details><summary>¿Cómo se calcula?</summary><p>Usamos valores aproximados por juego para una RTX 4060 a 1080p en alta. Ajustamos según gráfica, resolución y calidad, con un límite por CPU y una penalización por RAM inferior a 16 GB. El rango es ±15 % y el rendimiento real puede quedar fuera.</p></details></aside></div>
-<footer><small>RigLab 1.0 · Tu selección se guarda en este dispositivo.</small></footer></main>
+<footer><small>RigLab 1.1 · Tu selección se guarda en este dispositivo.</small></footer></main>
 <dialog><div class="row"><h2 id="heading"></h2><button id="closeBtn">Cerrar ×</button></div><input type="search" placeholder="Buscar por marca o modelo…" aria-label="Buscar componente"><div class="grid" id="options"></div></dialog>
 <script>
 const $=s=>document.querySelector(s)
@@ -39,6 +51,13 @@ const catalog=[
 ['Samsung 990 Pro','WD Black SN850X','Kingston NV2','Crucial P3 Plus'].flatMap(x=>[1,2].map(t=>['NVMe',x,t]))
 ]
 let picks,res,q
+function theme(blue){
+ document.documentElement.classList.toggle('blue',blue)
+ $('#theme').textContent=blue?'Usar naranja':'Usar azul'
+ try{localStorage.rigBlue=blue?'1':'0'}catch{}
+}
+try{theme(localStorage.rigBlue==='1')}catch{theme(false)}
+$('#theme').onclick=()=>theme(!document.documentElement.classList.contains('blue'))
 function defaults(){picks=names.map(()=>0);res=1;q='1'}
 defaults()
 try{
@@ -51,7 +70,7 @@ function detail(i,[brand,name,n,w]){
 function card(i,j){
  const part=catalog[i][j], [brand,name]=part
  const pos=[brand==='AMD'?0:1,brand==='AMD Radeon'?3:2,4,5,6,7,8][i]
- const pic=i===7?'<svg class="pic" style="background:none" viewBox="0 0 100 100"><g transform="rotate(-20 50 50)"><rect x="5" y="34" width="89" height="32" rx="4" fill="#333744" stroke="#9ba0b1"/><path stroke="#dcb15f" stroke-width="7" d="M95 36v27"/><rect x="12" y="37" width="74" height="26" fill="#080911"/><text x="19" y="55" fill="white" font-weight="bold">NVMe</text><path stroke="#9966ff" stroke-width="4" d="M72 40v20m7-20v20"/></g></svg>':'<div class="pic" style="background-position:'+pos%3*50+'% '+Math.floor(pos/3)*50+'%"></div>'
+ const pic=i===7?'<svg class="pic" style="background:none" viewBox="0 0 100 100"><g transform="rotate(-20 50 50)"><rect x="5" y="34" width="89" height="32" rx="4" fill="#373737" stroke="#a0a0a0"/><path stroke="#dcb15f" stroke-width="7" d="M95 36v27"/><rect x="12" y="37" width="74" height="26" fill="#090909"/><text x="19" y="55" fill="white" font-weight="bold">NVMe</text><path stroke="#666666" stroke-width="4" d="M72 40v20m7-20v20"/></g></svg>':'<div class="pic" style="background-position:'+pos%3*50+'% '+Math.floor(pos/3)*50+'%"></div>'
  return '<button class="card">'+pic+'<span><label>'+names[i]+'</label><b>'+name+'</b><small>'+detail(i,part)+'</small></span><i>›</i></button>'
 }
 const modal=$('dialog'),search=$('input')
